@@ -24,12 +24,4 @@ Developing solutions in **low-level software**, **hardware and embedded systems*
 **Control Systems:** Modeling • Controllers • MATLAB/Simulink  
 **Applications:** Tauri • React • TypeScript
 
----
-
-<img
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=enthonyaraujo&layout=compact&theme=tokyonight&hide_border=true"
-  alt="Most Used Languages"
-  height="145"
-/>
-
 </div>
