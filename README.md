@@ -8,4 +8,4 @@ Interested in systems programming, Linux, embedded systems, and control engineer
 
 **Projects:** [gitRUST](https://github.com/enthonyaraujo/gitRUST) · [controLAB](https://github.com/enthonyaraujo/controLAB) · [Attack Shark X3 for Linux](https://github.com/enthonyaraujo/attack-shark-x3-linux)
 
-[LinkedIn](https://br.linkedin.com/in/enthonyaraujo) · [Study Portal](https://enthonyaraujo.github.io/eng-comp/)
+[LinkedIn](https://br.linkedin.com/in/enthonyaraujo)
